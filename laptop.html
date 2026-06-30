@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMEX - Laptop Gaming On-The-Go</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-color: #0a0e17;
+            --card-bg: #111827;
+            --accent-color: #ffb703;
+            --accent-hover: #fb8500;
+            --text-light: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            background-color: #05070b !important;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        .navbar-brand {
+            color: var(--accent-color) !important;
+            font-weight: 800;
+        }
+        .nav-link {
+            color: var(--text-light) !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--accent-color) !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(10, 14, 23, 0.4), rgba(10, 14, 23, 0.9)), 
+                        url('https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: #000;
+            font-weight: bold;
+            padding: 10px 28px;
+            border-radius: 5px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            color: var(--text-light);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(251, 133, 0, 0.4);
+        }
+
+        .features-ribbon {
+            background-color: #05070b;
+            padding: 22px 0;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        .section-heading {
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 45px;
+        }
+        .section-heading::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+
+        .custom-card {
+            background-color: var(--card-bg);
+            border: 1px solid #1f2937;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.4s ease;
+        }
+        .custom-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 25px rgba(255, 183, 3, 0.15);
+        }
+        .custom-card img {
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .custom-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .product-img-wrapper {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0a0e17;
+            padding: 15px;
+        }
+        .product-img-wrapper img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        footer {
+            background-color: #05070b;
+            padding: 60px 0 20px;
+            border-top: 1px solid #1f2937;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fa-solid : fa-laptop me-2"></i>GAME<span class="text-white">X</span></a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#laptopNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="laptopNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Laptop Games</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mobile.html">Mobile Game</a></li>
+                            <li><a class="dropdown-item" href="pcgame.html">PC Game</a></li>
+                            <li><a class="dropdown-item active" href="laptop.html">Laptop Game</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Portable Gear</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="badge bg-success mb-3 px-3 py-2 text-uppercase fw-bold">Battery & RAM Optimized</span>
+                    <h1 class="display-3 fw-bold mb-3">Gaming Power <br><span class="text-accent">Anywhere, Anytime</span></h1>
+                    <p class="text-light opacity-75 fs-5 mb-4">Highly optimized titles curated specifically for portable gaming hardware. Smooth frame rates without thermal throttling.</p>
+                    <button class="btn btn-accent btn-lg">Explore Laptop Titles</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ribbon -->
+    <section class="features-ribbon text-center">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-battery-three-quarters text-accent me-2"></i> Power Friendly</div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-compress-alt text-accent me-2"></i> Low Storage Footprint</div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-space-shuttle text-accent me-2"></i> Fast Loading Specs</div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400"><i class="fas fa-wifi text-accent me-2"></i> Offline Modes Included</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laptop Games Grid -->
+    <section class="container py-5 my-3">
+        <h2 class="text-center section-heading text-uppercase" data-aos="fade-up">Highly Optimized Laptop Games</h2>
+        
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="custom-card">
+                    <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Hades">
+                    <div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+                        <div>
+                            <h5 class="fw-bold">Hades II</h5>
+                            <p class="text-muted small">Action Rogue-like / Fast Paced</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="text-accent fw-bold fs-5">$29.99</span>
+                            <button class="btn btn-sm btn-accent px-3">Download</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="custom-card">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Forza">
+                    <div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+                        <div>
+                            <h5 class="fw-bold">Forza Horizon 5</h5>
+                            <p class="text-muted small">Open World Racing (Laptop Edition)</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="text-accent fw-bold fs-5">$49.99</span>
+                            <button class="btn btn-sm btn-accent px-3">Get Digital Key</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="custom-card">
+                    <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=600&auto=format&fit=crop" class="card-img-top" alt="Minecraft">
+                    <div class="p-4 d-flex flex-column flex-grow-1 justify-content-between">
+                        <div>
+                            <h5 class="fw-bold">Minecraft Java Edition</h5>
+                            <p class="text-muted small">Sandbox / Low Spec Friendly</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="text-accent fw-bold fs-5">$26.95</span>
+                            <button class="btn btn-sm btn-accent px-3">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laptop Gear Shop -->
+    <section class="container py-5 border-top border-secondary">
+        <h2 class="text-center section-heading text-uppercase" data-aos="fade-up">Essential Portable Accessories</h2>
+        
+        <div class="row g-4">
+            <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                <div class="custom-card p-3 text-center">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1625842268584-8f329043265c?q=80&w=400&auto=format&fit=crop" alt="Cooler Pad">
+                    </div>
+                    <h6 class="mt-3 fw-bold mb-1">Multi-Fan Laptop Cooling Pad</h6>
+                    <span class="text-accent fw-bold">$35.00</span>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                <div class="custom-card p-3 text-center">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=400&auto=format&fit=crop" alt="Compact Mouse">
+                    </div>
+                    <h6 class="mt-3 fw-bold mb-1">Ergonomic Portable Gaming Mouse</h6>
+                    <span class="text-accent fw-bold">$39.00</span>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                <div class="custom-card p-3 text-center">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=400&auto=format&fit=crop" alt="Earphones">
+                    </div>
+                    <h6 class="mt-3 fw-bold mb-1">In-Ear Gaming Earphones</h6>
+                    <span class="text-accent fw-bold">$25.00</span>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                <div class="custom-card p-3 text-center">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=400&auto=format&fit=crop" alt="Backpack">
+                    </div>
+                    <h6 class="mt-3 fw-bold mb-1">Heavy-Duty Tactical Laptop Bag</h6>
+                    <span class="text-accent fw-bold">$55.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center text-md-start">
+            <p class="text-center text-muted small mb-0">&copy; 2026 Game. Laptop Store Edition.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ once: true });</script>
+</body>
+</html>
